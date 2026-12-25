@@ -4,7 +4,7 @@ import os from 'os'
 const app = express()
 const PORT = 3000
 app.get("/", (req,res)=>{
-	const message=`hello world, I am hossin Benhabib ${os.hostname()}`: version 1.2
+	const message = `hello world, I am hossin Benhabib ${os.hostname()}: version 1.2`
 	res.send(message)
 })
 app.listen(PORT,()=>{
